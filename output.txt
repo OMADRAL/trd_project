@@ -1,0 +1,519 @@
+the result is this Microsoft Windows [Version 10.0.26200.8457]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Ouma\Desktop\traderProject_new - Copy>cd src
+
+C:\Users\Ouma\Desktop\traderProject_new - Copy\src>python train.py
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loaded AAPL 2010-2023: 3241 steps
+Loaded AAPL 2007-2009: 724 steps
+Loaded AAPL 2020-2021: 324 steps
+Loaded AAPL 2021-2022: 263 steps
+Loaded MSFT 2010-2023: 3241 steps
+Loaded MSFT 2007-2009: 724 steps
+Loaded MSFT 2020-2021: 324 steps
+Loaded MSFT 2021-2022: 263 steps
+Loaded TSLA 2010-2023: 3119 steps
+$TSLA: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+
+1 Failed download:
+['TSLA']: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+Loaded TSLA 2020-2021: 324 steps
+Loaded TSLA 2021-2022: 263 steps
+Loaded NVDA 2010-2023: 3241 steps
+Loaded NVDA 2007-2009: 724 steps
+Loaded NVDA 2020-2021: 324 steps
+Loaded NVDA 2021-2022: 263 steps
+Loaded JPM 2010-2023: 3241 steps
+Loaded JPM 2007-2009: 724 steps
+Loaded JPM 2020-2021: 324 steps
+Loaded JPM 2021-2022: 263 steps
+Loaded AMZN 2010-2023: 3241 steps
+Loaded AMZN 2007-2009: 724 steps
+Loaded AMZN 2020-2021: 324 steps
+Loaded AMZN 2021-2022: 263 steps
+Loaded META 2010-2023: 2642 steps
+$META: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+
+1 Failed download:
+['META']: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+Loaded META 2020-2021: 324 steps
+Loaded META 2021-2022: 263 steps
+Loaded SPY 2010-2023: 3241 steps
+Loaded SPY 2007-2009: 724 steps
+Loaded SPY 2020-2021: 324 steps
+Loaded SPY 2021-2022: 263 steps
+Loaded QQQ 2010-2023: 3241 steps
+Loaded QQQ 2007-2009: 724 steps
+Loaded QQQ 2020-2021: 324 steps
+Loaded QQQ 2021-2022: 263 steps
+Loaded GLD 2010-2023: 3241 steps
+Loaded GLD 2007-2009: 724 steps
+Loaded GLD 2020-2021: 324 steps
+Loaded GLD 2021-2022: 263 steps
+Loaded KO 2010-2023: 3241 steps
+Loaded KO 2007-2009: 724 steps
+Loaded KO 2020-2021: 324 steps
+Loaded KO 2021-2022: 263 steps
+Loaded PG 2010-2023: 3241 steps
+Loaded PG 2007-2009: 724 steps
+Loaded PG 2020-2021: 324 steps
+Loaded PG 2021-2022: 263 steps
+Loaded JNJ 2010-2023: 3241 steps
+Loaded JNJ 2007-2009: 724 steps
+Loaded JNJ 2020-2021: 324 steps
+Loaded JNJ 2021-2022: 263 steps
+Loaded WMT 2010-2023: 3241 steps
+Loaded WMT 2007-2009: 724 steps
+Loaded WMT 2020-2021: 324 steps
+Loaded WMT 2021-2022: 263 steps
+Loaded V 2010-2023: 3241 steps
+Loaded V 2007-2009: 420 steps
+Loaded V 2020-2021: 324 steps
+Loaded V 2021-2022: 263 steps
+Loaded NFLX 2010-2023: 3241 steps
+Loaded NFLX 2007-2009: 724 steps
+Loaded NFLX 2020-2021: 324 steps
+Loaded NFLX 2021-2022: 263 steps
+Loaded SNAP 2010-2023: 1439 steps
+$SNAP: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+
+1 Failed download:
+['SNAP']: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+Loaded SNAP 2020-2021: 324 steps
+Loaded SNAP 2021-2022: 263 steps
+Loaded UBER 2010-2023: 888 steps
+$UBER: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+
+1 Failed download:
+['UBER']: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+Loaded UBER 2020-2021: 324 steps
+Loaded UBER 2021-2022: 263 steps
+Loaded BABA 2010-2023: 2055 steps
+$BABA: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+
+1 Failed download:
+['BABA']: possibly delisted; no price data found  (1d 2007-01-01 -> 2009-12-31) (Yahoo error = "Data doesn't exist for startDate = 1167627600, endDate = 1262235600")
+Loaded BABA 2020-2021: 324 steps
+Loaded BABA 2021-2022: 263 steps
+Loaded TSM 2010-2023: 3241 steps
+Loaded TSM 2007-2009: 724 steps
+Loaded TSM 2020-2021: 324 steps
+Loaded TSM 2021-2022: 263 steps
+Using cpu device
+Logging to ./logs/universal/PPO_1
+------------------------------
+| time/              |       |
+|    fps             | 4000  |
+|    iterations      | 1     |
+|    time_elapsed    | 19    |
+|    total_timesteps | 76800 |
+------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 497         |
+|    iterations           | 2           |
+|    time_elapsed         | 308         |
+|    total_timesteps      | 153600      |
+| train/                  |             |
+|    approx_kl            | 0.002185299 |
+|    clip_fraction        | 0.0127      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.42       |
+|    explained_variance   | -0.0019     |
+|    learning_rate        | 0.000285    |
+|    loss                 | 15          |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0011     |
+|    std                  | 1           |
+|    value_loss           | 31.2        |
+-----------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 413          |
+|    iterations           | 3            |
+|    time_elapsed         | 556          |
+|    total_timesteps      | 230400       |
+| train/                  |              |
+|    approx_kl            | 0.0020091045 |
+|    clip_fraction        | 0.0117       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.42        |
+|    explained_variance   | 0.00206      |
+|    learning_rate        | 0.00027      |
+|    loss                 | 16.9         |
+|    n_updates            | 20           |
+|    policy_gradient_loss | -0.000719    |
+|    std                  | 0.994        |
+|    value_loss           | 29.3         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 362          |
+|    iterations           | 4            |
+|    time_elapsed         | 848          |
+|    total_timesteps      | 307200       |
+| train/                  |              |
+|    approx_kl            | 0.0026694671 |
+|    clip_fraction        | 0.0172       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.41        |
+|    explained_variance   | -0.00174     |
+|    learning_rate        | 0.000255     |
+|    loss                 | 16.4         |
+|    n_updates            | 30           |
+|    policy_gradient_loss | -0.00103     |
+|    std                  | 0.987        |
+|    value_loss           | 32.2         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 330          |
+|    iterations           | 5            |
+|    time_elapsed         | 1163         |
+|    total_timesteps      | 384000       |
+| train/                  |              |
+|    approx_kl            | 0.0023886403 |
+|    clip_fraction        | 0.0145       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.4         |
+|    explained_variance   | 0.0104       |
+|    learning_rate        | 0.000241     |
+|    loss                 | 13.7         |
+|    n_updates            | 40           |
+|    policy_gradient_loss | -0.00108     |
+|    std                  | 0.984        |
+|    value_loss           | 30.7         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 303          |
+|    iterations           | 6            |
+|    time_elapsed         | 1519         |
+|    total_timesteps      | 460800       |
+| train/                  |              |
+|    approx_kl            | 0.0027663028 |
+|    clip_fraction        | 0.0229       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.39        |
+|    explained_variance   | 0.0102       |
+|    learning_rate        | 0.000226     |
+|    loss                 | 14.2         |
+|    n_updates            | 50           |
+|    policy_gradient_loss | -0.00146     |
+|    std                  | 0.977        |
+|    value_loss           | 27.5         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 296          |
+|    iterations           | 7            |
+|    time_elapsed         | 1812         |
+|    total_timesteps      | 537600       |
+| train/                  |              |
+|    approx_kl            | 0.0026847422 |
+|    clip_fraction        | 0.0226       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.39        |
+|    explained_variance   | 0.025        |
+|    learning_rate        | 0.000211     |
+|    loss                 | 15.6         |
+|    n_updates            | 60           |
+|    policy_gradient_loss | -0.00137     |
+|    std                  | 0.972        |
+|    value_loss           | 29.9         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 278          |
+|    iterations           | 8            |
+|    time_elapsed         | 2204         |
+|    total_timesteps      | 614400       |
+| train/                  |              |
+|    approx_kl            | 0.0025428783 |
+|    clip_fraction        | 0.0215       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.38        |
+|    explained_variance   | 0.04         |
+|    learning_rate        | 0.000196     |
+|    loss                 | 14.1         |
+|    n_updates            | 70           |
+|    policy_gradient_loss | -0.00102     |
+|    std                  | 0.965        |
+|    value_loss           | 29.2         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 275          |
+|    iterations           | 9            |
+|    time_elapsed         | 2509         |
+|    total_timesteps      | 691200       |
+| train/                  |              |
+|    approx_kl            | 0.0032057557 |
+|    clip_fraction        | 0.0259       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.38        |
+|    explained_variance   | 0.051        |
+|    learning_rate        | 0.000181     |
+|    loss                 | 16.4         |
+|    n_updates            | 80           |
+|    policy_gradient_loss | -0.000452    |
+|    std                  | 0.962        |
+|    value_loss           | 28.5         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 276          |
+|    iterations           | 10           |
+|    time_elapsed         | 2780         |
+|    total_timesteps      | 768000       |
+| train/                  |              |
+|    approx_kl            | 0.0033657555 |
+|    clip_fraction        | 0.0285       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.38        |
+|    explained_variance   | 0.0842       |
+|    learning_rate        | 0.000166     |
+|    loss                 | 16           |
+|    n_updates            | 90           |
+|    policy_gradient_loss | -0.00069     |
+|    std                  | 0.961        |
+|    value_loss           | 29           |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 277          |
+|    iterations           | 11           |
+|    time_elapsed         | 3049         |
+|    total_timesteps      | 844800       |
+| train/                  |              |
+|    approx_kl            | 0.0034052655 |
+|    clip_fraction        | 0.0283       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.37        |
+|    explained_variance   | 0.082        |
+|    learning_rate        | 0.000152     |
+|    loss                 | 11.3         |
+|    n_updates            | 100          |
+|    policy_gradient_loss | -0.000573    |
+|    std                  | 0.951        |
+|    value_loss           | 30.2         |
+------------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 277          |
+|    iterations           | 12           |
+|    time_elapsed         | 3324         |
+|    total_timesteps      | 921600       |
+| train/                  |              |
+|    approx_kl            | 0.0035371736 |
+|    clip_fraction        | 0.0272       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.36        |
+|    explained_variance   | 0.134        |
+|    learning_rate        | 0.000137     |
+|    loss                 | 13.1         |
+|    n_updates            | 110          |
+|    policy_gradient_loss | -0.000925    |
+|    std                  | 0.941        |
+|    value_loss           | 27.9         |
+------------------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 277         |
+|    iterations           | 13          |
+|    time_elapsed         | 3601        |
+|    total_timesteps      | 998400      |
+| train/                  |             |
+|    approx_kl            | 0.003213496 |
+|    clip_fraction        | 0.0285      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.35       |
+|    explained_variance   | 0.196       |
+|    learning_rate        | 0.000122    |
+|    loss                 | 13.9        |
+|    n_updates            | 120         |
+|    policy_gradient_loss | -0.000818   |
+|    std                  | 0.933       |
+|    value_loss           | 28.5        |
+-----------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 277          |
+|    iterations           | 14           |
+|    time_elapsed         | 3869         |
+|    total_timesteps      | 1075200      |
+| train/                  |              |
+|    approx_kl            | 0.0030616918 |
+|    clip_fraction        | 0.0224       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.34        |
+|    explained_variance   | 0.211        |
+|    learning_rate        | 0.000107     |
+|    loss                 | 14.4         |
+|    n_updates            | 130          |
+|    policy_gradient_loss | -0.000777    |
+|    std                  | 0.926        |
+|    value_loss           | 27.9         |
+------------------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 278         |
+|    iterations           | 15          |
+|    time_elapsed         | 4141        |
+|    total_timesteps      | 1152000     |
+| train/                  |             |
+|    approx_kl            | 0.003675115 |
+|    clip_fraction        | 0.0263      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.34       |
+|    explained_variance   | 0.215       |
+|    learning_rate        | 9.21e-05    |
+|    loss                 | 15.6        |
+|    n_updates            | 140         |
+|    policy_gradient_loss | -0.00059    |
+|    std                  | 0.917       |
+|    value_loss           | 28          |
+-----------------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 278         |
+|    iterations           | 16          |
+|    time_elapsed         | 4418        |
+|    total_timesteps      | 1228800     |
+| train/                  |             |
+|    approx_kl            | 0.004064512 |
+|    clip_fraction        | 0.035       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.32       |
+|    explained_variance   | 0.261       |
+|    learning_rate        | 7.73e-05    |
+|    loss                 | 11.8        |
+|    n_updates            | 150         |
+|    policy_gradient_loss | -0.00184    |
+|    std                  | 0.903       |
+|    value_loss           | 26.7        |
+-----------------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 278         |
+|    iterations           | 17          |
+|    time_elapsed         | 4691        |
+|    total_timesteps      | 1305600     |
+| train/                  |             |
+|    approx_kl            | 0.003157606 |
+|    clip_fraction        | 0.0211      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.31       |
+|    explained_variance   | 0.284       |
+|    learning_rate        | 6.24e-05    |
+|    loss                 | 14.6        |
+|    n_updates            | 160         |
+|    policy_gradient_loss | -0.000591   |
+|    std                  | 0.892       |
+|    value_loss           | 29.3        |
+-----------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 278          |
+|    iterations           | 18           |
+|    time_elapsed         | 4966         |
+|    total_timesteps      | 1382400      |
+| train/                  |              |
+|    approx_kl            | 0.0034518247 |
+|    clip_fraction        | 0.028        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.3         |
+|    explained_variance   | 0.299        |
+|    learning_rate        | 4.76e-05     |
+|    loss                 | 12.7         |
+|    n_updates            | 170          |
+|    policy_gradient_loss | -0.00115     |
+|    std                  | 0.881        |
+|    value_loss           | 26.2         |
+------------------------------------------
+-----------------------------------------
+| time/                   |             |
+|    fps                  | 277         |
+|    iterations           | 19          |
+|    time_elapsed         | 5258        |
+|    total_timesteps      | 1459200     |
+| train/                  |             |
+|    approx_kl            | 0.003315225 |
+|    clip_fraction        | 0.0222      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -1.28       |
+|    explained_variance   | 0.25        |
+|    learning_rate        | 3.27e-05    |
+|    loss                 | 9.72        |
+|    n_updates            | 180         |
+|    policy_gradient_loss | -0.000735   |
+|    std                  | 0.871       |
+|    value_loss           | 27.3        |
+-----------------------------------------
+------------------------------------------
+| time/                   |              |
+|    fps                  | 276          |
+|    iterations           | 20           |
+|    time_elapsed         | 5547         |
+|    total_timesteps      | 1536000      |
+| train/                  |              |
+|    approx_kl            | 0.0034927567 |
+|    clip_fraction        | 0.0258       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | -1.28        |
+|    explained_variance   | 0.314        |
+|    learning_rate        | 1.79e-05     |
+|    loss                 | 14.8         |
+|    n_updates            | 190          |
+|    policy_gradient_loss | -0.00101     |
+|    std                  | 0.863        |
+|    value_loss           | 29.4         |
+------------------------------------------
+
+ Universal AGI model saved — zero tuning needed for any stock.
+
+C:\Users\Ouma\Desktop\traderProject_new - Copy\src>python test.py
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+==================================================
+Testing: TSLA (SEEN)
+IA: $2,437.71 | B&H: $19,483.29 | Sharpe: -1.21
+
+==================================================
+Testing: HOOD (UNSEEN)
+IA: $5,488.43 | B&H: $36,011.29 | Sharpe: -0.41
+
+==================================================
+Testing: PLTR (UNSEEN)
+IA: $13,038.95 | B&H: $76,340.26 | Sharpe: 0.56
+
+==================================================
+Testing: MCD (UNSEEN)
+IA: $11,362.49 | B&H: $11,379.56 | Sharpe: 0.53
+
+==================================================
+Testing: XOM (UNSEEN)
+IA: $10,357.71 | B&H: $9,669.86 | Sharpe: 0.21
+
+==================================================
+Testing: DIS (UNSEEN)
+IA: $9,923.99 | B&H: $10,268.11 | Sharpe: 0.18
+
+===========================================================================
+                    AGI MODEL — GENERALIZATION RESULTS                     
+===========================================================================
+TSLA     SEEN         $    2,438 $   19,483    -1.21   -84.0%     37.7%     Lost
+HOOD     UNSEEN       $    5,488 $   36,011    -0.41   -71.2%     42.3%     Lost
+PLTR     UNSEEN       $   13,039 $   76,340     0.56   -54.5%     40.2%     Lost
+MCD      UNSEEN       $   11,362 $   11,380     0.53   -17.2%     52.6%     Lost
+XOM      UNSEEN       $   10,358 $    9,670     0.21   -18.7%     50.0%     Beat
+DIS      UNSEEN       $    9,924 $   10,268     0.18   -30.0%     48.5%     Lost
+
+Generalization rate on UNSEEN stocks: 20%
+
+C:\Users\Ouma\Desktop\traderProject_new - Copy\src>
